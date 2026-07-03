@@ -35,16 +35,6 @@
 			path = BlueScreenApp;
 			sourceTree = "<group>";
 		};
-		80FDA8502FF7CADC00B7557C /* BlueScreenAppTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = BlueScreenAppTests;
-			sourceTree = "<group>";
-		};
-		80FDA85A2FF7CADC00B7557C /* BlueScreenAppUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = BlueScreenAppUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,8 +66,6 @@
 			isa = PBXGroup;
 			children = (
 				80FDA8402FF7CADB00B7557C /* BlueScreenApp */,
-				80FDA8502FF7CADC00B7557C /* BlueScreenAppTests */,
-				80FDA85A2FF7CADC00B7557C /* BlueScreenAppUITests */,
 				80FDA83F2FF7CADB00B7557C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,9 +118,6 @@
 			dependencies = (
 				80FDA84F2FF7CADC00B7557C /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				80FDA8502FF7CADC00B7557C /* BlueScreenAppTests */,
-			);
 			name = BlueScreenAppTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +137,6 @@
 			);
 			dependencies = (
 				80FDA8592FF7CADC00B7557C /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				80FDA85A2FF7CADC00B7557C /* BlueScreenAppUITests */,
 			);
 			name = BlueScreenAppUITests;
 			packageProductDependencies = (
